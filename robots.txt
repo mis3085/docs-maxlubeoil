@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://smp.maxlubeoil.com/sitemap.xml
